@@ -1,0 +1,9 @@
+﻿# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# Local DB
+*.db
+*.db-journal
